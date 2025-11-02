@@ -1,0 +1,27 @@
+vim.o.number = true
+vim.o.relativenumber = true
+vim.o.clipboard = 'unnamedplus'
+vim.o.wrap = false
+vim.o.linebreak = true
+vim.o.mouse = 'a'
+vim.o.ignorecase = true
+vim.o.smartcase = true
+vim.o.softtabstop = 2
+vim.o.shiftwidth = 2
+vim.o.tabstop = 2
+vim.o.expandtab = true
+vim.o.scrolloff = 4
+vim.o.sidescrolloff = 8
+vim.o.cursorline = false
+vim.o.splitbelow = true
+vim.o.splitright = true
+vim.o.hlsearch = false
+vim.o.showmode = false
+vim.opt.termguicolors = true
+vim.o.smartindent = true
+vim.o.swapfile = false
+vim.o.numberwidth = 2
+vim.o.fileencoding='utf-8'
+vim.o.cmdheight = 1
+vim.o.timeoutlen = 350
+
